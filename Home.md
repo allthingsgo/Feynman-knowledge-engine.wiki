@@ -1,1 +1,1 @@
-Welcome to the Feynman-knowledge-engine wiki!
+Welcome to a fork of Feynman-knowledge-engine. My objective of the original forking is to understand, to what extend, Garry Morrison's development of BKO scheme/notation can apply itself with minimum modification of library python codes to process utf-8 encoded files in input/output stream.
