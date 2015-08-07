@@ -1,1 +1,5 @@
 1. http://semantic-db.org/the-semantic-agent-v2/slurp-diaries.py
+
+this client code can be changed slightly to extract other sections (Op-Ed, Meta ...etc) on kuro5hin.org ...each  run, I use a different "k5-#".sw
+
+
