@@ -1,2 +1,1 @@
-Welcome! my notes on most elementary use/test/ cases. <p>
 1. http://semantic-db.org/the-semantic-agent-v2/slurp-diaries.py
