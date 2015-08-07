@@ -1,5 +1,2 @@
-Welcome! this is my notes of most elementary use/test/ cases. <br>
-1.http://semantic-db.org/the-semantic-agent-v2/slurp-diaries.py    [slurp-k5]
-
-
-
+Welcome! my notes on most elementary use/test/ cases. <p>
+1. http://semantic-db.org/the-semantic-agent-v2/slurp-diaries.py
